@@ -1,0 +1,79 @@
+# Prohlizecovy redakcni system: https://app.pagescms.org/
+media:
+  input: images
+  output: /images
+  extensions: [jpg, jpeg, png, webp]
+content:
+  - name: homepage
+    label: Web Maxe – obsah a výsledky
+    type: file
+    path: content.json
+    format: json
+    fields:
+      - name: tagline_cs
+        label: Slogan česky
+        type: string
+      - name: tagline_en
+        label: Slogan anglicky
+        type: string
+      - name: about_cs
+        label: O Maxovi česky
+        type: text
+      - name: about_en
+        label: About Max in English
+        type: text
+      - name: partner_cs
+        label: Spolupráce česky
+        type: text
+      - name: partner_en
+        label: Partnerships in English
+        type: text
+      - name: instagram
+        label: Instagram odkaz
+        type: string
+      - name: results
+        label: Závodní výsledky
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{year} – {event} – {place}. místo"
+        fields:
+          - name: year
+            label: Rok
+            type: string
+          - name: event
+            label: Název závodu česky
+            type: string
+          - name: event_en
+            label: Název anglicky
+            type: string
+          - name: category
+            label: Kategorie
+            type: string
+          - name: place
+            label: Umístění (1, 2, 3 ...)
+            type: number
+          - name: location
+            label: Místo česky
+            type: string
+          - name: location_en
+            label: Místo anglicky
+            type: string
+      - name: photos
+        label: Fotogalerie
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{caption_cs}"
+        fields:
+          - name: src
+            label: Fotografie
+            type: image
+          - name: caption_cs
+            label: Popisek česky
+            type: string
+          - name: caption_en
+            label: Caption in English
+            type: string

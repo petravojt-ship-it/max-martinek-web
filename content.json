@@ -1,0 +1,134 @@
+{
+  "tagline_cs": "RADOST. STYL.",
+  "tagline_en": "JOY. STYLE.",
+  "about_cs": "Max Martinek je mladý český skateboardista a člen české reprezentace. Nejraději jezdí bowl a park. Skateboarding je pro něj radost z pohybu, překonávání vlastních hranic i přátelství s lidmi, které potkává na závodech doma a v zahraničí.",
+  "about_en": "Max Martinek is a young Czech skateboarder and member of the Czech national team. Bowl and park are his favourite disciplines. For Max, skateboarding means joy, progression and friendships built at competitions in the Czech Republic and abroad.",
+  "partner_cs": "Max rád navazuje spolupráce se značkami, které podporují mladé skateboardisty. Pro nabídky partnerství, závodní spolupráci nebo mediální dotazy napište přes jeho Instagram.",
+  "partner_en": "Max welcomes partnerships with brands supporting young skateboarders. For sponsorship, competition collaborations or media enquiries, get in touch via Instagram.",
+  "instagram": "https://www.instagram.com/maxinthebowl/",
+  "results": [
+    {
+      "year": "2026",
+      "event": "MČR v U-rampě",
+      "event_en": "Czech Championships — Vert",
+      "category": "U15",
+      "place": 1,
+      "location": "Česká republika",
+      "location_en": "Czech Republic"
+    },
+    {
+      "year": "2026",
+      "event": "MČR Park",
+      "event_en": "Czech Championships — Park",
+      "category": "U15",
+      "place": 1,
+      "location": "Česká republika",
+      "location_en": "Czech Republic"
+    },
+    {
+      "year": "2026",
+      "event": "World Rookie Tour — Chemnitz",
+      "event_en": "World Rookie Tour — Chemnitz",
+      "category": "Park U15",
+      "place": 3,
+      "location": "Německo",
+      "location_en": "Germany"
+    },
+    {
+      "year": "2026",
+      "event": "Berlin Championship",
+      "event_en": "Berlin Championship",
+      "category": "Park U15",
+      "place": 2,
+      "location": "Berlín, Německo",
+      "location_en": "Berlin, Germany"
+    },
+    {
+      "year": "2026",
+      "event": "Bayerische Landesmeisterschaft Skateboard",
+      "event_en": "Bavarian Skateboarding Championships",
+      "category": "Park",
+      "place": 3,
+      "location": "Bavorsko, Německo",
+      "location_en": "Bavaria, Germany"
+    },
+    {
+      "year": "2024",
+      "event": "World Rookie Tour — Chemnitz",
+      "event_en": "World Rookie Tour — Chemnitz",
+      "category": "Park U15",
+      "place": 3,
+      "location": "Německo",
+      "location_en": "Germany"
+    },
+    {
+      "year": "2022",
+      "event": "MČR Park",
+      "event_en": "Czech Championships — Park",
+      "category": "U10",
+      "place": 1,
+      "location": "Česká republika",
+      "location_en": "Czech Republic"
+    },
+    {
+      "year": "2021",
+      "event": "MČR Park",
+      "event_en": "Czech Championships — Park",
+      "category": "U10",
+      "place": 1,
+      "location": "Česká republika",
+      "location_en": "Czech Republic"
+    },
+    {
+      "year": "2020",
+      "event": "MČR Park",
+      "event_en": "Czech Championships — Park",
+      "category": "U10",
+      "place": 1,
+      "location": "Česká republika",
+      "location_en": "Czech Republic"
+    }
+  ],
+  "photos": [
+    {
+      "src": "images/mystic-cup.webp",
+      "caption_cs": "Mystic Skate Cup — moment po závodě",
+      "caption_en": "Mystic Skate Cup — after the competition"
+    },
+    {
+      "src": "images/skate-community.webp",
+      "caption_cs": "Mezi ostatními jezdci na závodech",
+      "caption_en": "With fellow riders at a competition"
+    },
+    {
+      "src": "images/bowl-session.webp",
+      "caption_cs": "Jízda v bowlu",
+      "caption_en": "Bowl session"
+    },
+    {
+      "src": "images/czech-team.webp",
+      "caption_cs": "Czech Skateboarding",
+      "caption_en": "Czech Skateboarding"
+    },
+    {
+      "src": "images/indoor-bowl.webp",
+      "caption_cs": "Trénink v krytém bowlu",
+      "caption_en": "Indoor bowl practice"
+    },
+    {
+      "src": "images/skate-award.webp",
+      "caption_cs": "Se závodní cenou",
+      "caption_en": "With a competition award"
+    },
+    {
+      "src": "images/skate-trick.webp",
+      "caption_cs": "Trik na hraně bowlu",
+      "caption_en": "Trick at the coping"
+    },
+    {
+      "src": "images/world-rookie.webp",
+      "caption_cs": "Kvalifikační poukaz World Rookie Tour 2026",
+      "caption_en": "World Rookie Tour 2026 qualification ticket"
+    }
+  ]
+}
