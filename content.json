@@ -1,10 +1,10 @@
 {
   "tagline_cs": "RADOST. STYL.",
   "tagline_en": "JOY. STYLE.",
-  "about_cs": "Max Martinek je mladý český skateboardista a člen české reprezentace. Nejraději jezdí bowl a park. Skateboarding je pro něj radost z pohybu, překonávání vlastních hranic i přátelství s lidmi, které potkává na závodech doma a v zahraničí.",
-  "about_en": "Max Martinek is a young Czech skateboarder and member of the Czech national team. Bowl and park are his favourite disciplines. For Max, skateboarding means joy, progression and friendships built at competitions in the Czech Republic and abroad.",
-  "partner_cs": "Max rád navazuje spolupráce se značkami, které podporují mladé skateboardisty. Pro nabídky partnerství, závodní spolupráci nebo mediální dotazy napište přes jeho Instagram.",
-  "partner_en": "Max welcomes partnerships with brands supporting young skateboarders. For sponsorship, competition collaborations or media enquiries, get in touch via Instagram.",
+  "about_cs": "Max Martinek je mladý český skateboardista a člen české reprezentace. Specializuje se na disciplínu park. Skateboarding je pro něj radost z pohybu, překonávání vlastních hranic i přátelství s lidmi, které potkává na závodech doma a v zahraničí.",
+  "about_en": "Max Martinek is a young Czech skateboarder and a member of the Czech national team. He specializes in the park discipline. For him, skateboarding represents the joy of movement, pushing his own limits, and the friendships he forms with people he meets at competitions both at home and abroad.",
+  "partner_cs": "Max je otevřený spolupráci se značkami, které podporují mladé skateboardisty. Pro nabídky partnerství, závodní spolupráci nebo mediální dotazy napište přes jeho Instagram.",
+  "partner_en": "Max is open to collaborating with brands that support young skateboarders. For partnership offers, event collaborations, or media inquiries, please reach out via his Instagram.",
   "instagram": "https://www.instagram.com/maxinthebowl/",
   "results": [
     {
@@ -91,42 +91,42 @@
   ],
   "photos": [
     {
-      "src": "images/mystic-cup.webp",
+      "src": "/images/mystic-cup.webp",
       "caption_cs": "Mystic Skate Cup — moment po závodě",
       "caption_en": "Mystic Skate Cup — after the competition"
     },
     {
-      "src": "images/skate-community.webp",
+      "src": "/images/skate-community.webp",
       "caption_cs": "Mezi ostatními jezdci na závodech",
       "caption_en": "With fellow riders at a competition"
     },
     {
-      "src": "images/bowl-session.webp",
+      "src": "/images/bowl-session.webp",
       "caption_cs": "Jízda v bowlu",
       "caption_en": "Bowl session"
     },
     {
-      "src": "images/czech-team.webp",
+      "src": "/images/czech-team.webp",
       "caption_cs": "Czech Skateboarding",
       "caption_en": "Czech Skateboarding"
     },
     {
-      "src": "images/indoor-bowl.webp",
+      "src": "/images/indoor-bowl.webp",
       "caption_cs": "Trénink v krytém bowlu",
       "caption_en": "Indoor bowl practice"
     },
     {
-      "src": "images/skate-award.webp",
+      "src": "/images/skate-award.webp",
       "caption_cs": "Se závodní cenou",
       "caption_en": "With a competition award"
     },
     {
-      "src": "images/skate-trick.webp",
+      "src": "/images/skate-trick.webp",
       "caption_cs": "Trik na hraně bowlu",
       "caption_en": "Trick at the coping"
     },
     {
-      "src": "images/world-rookie.webp",
+      "src": "/images/world-rookie.webp",
       "caption_cs": "Kvalifikační poukaz World Rookie Tour 2026",
       "caption_en": "World Rookie Tour 2026 qualification ticket"
     }
